@@ -4,7 +4,7 @@ A 3D action-adventure RPG where you explore beautiful landscapes, solve ancient 
 
 Built entirely using HTML, CSS, JavaScript, and Three.js.
 
-🎮 **[Play Now](xxx)**
+🎮 **[Play Now](https://sunveil-nu.vercel.app/)**
 
 ## ✨ Features
 
